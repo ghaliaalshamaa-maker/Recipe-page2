@@ -1,0 +1,119 @@
+*{
+    box-sizing: border-box;
+}
+
+.nutrition-container {
+
+  color: #5f5652;
+  font-family: "Outfit", sans-serif;;
+}
+.nutrition-container p {
+  color: #5f5652;
+  font-size: 15px;
+  margin-bottom: 20px;
+}
+
+.nutrition-table {
+  width: 100%;
+  border-collapse: collapse;
+}
+
+.nutrition-table td {
+  padding: 12px 30px;
+  border-bottom: 1px solid #e3dedb;
+}
+
+/* إزالة الخط السفلي من الصف الأخير */
+.nutrition-table tr:last-child td {
+  border-bottom: none;
+}
+
+.nutrition-table .label {
+  color: #5f5652;
+}
+
+.nutrition-table .value {
+  color: #854632;
+  font-weight: bold;
+}
+.container h2{
+     font-family: "Young Serif", serif;
+  font-weight: 400;
+   color:  hsl(14, 45%, 36%);
+}
+body{
+    background-color: hsl(30, 54%, 90%)
+}
+.container{
+background-color: hsl(0, 0%, 100%);
+max-width: 736px;
+width: 100%;
+height: auto;
+padding: 40px;
+margin: 120px auto;
+border-radius: 25px;
+}
+.container img{
+    
+max-width: 736px;
+width: 100%;
+border-radius: 25px;
+}
+.card{
+    background-color: hsl(330, 100%, 98%);
+    padding: 28px;
+  border-radius: 12px;
+  margin: 30px 0;
+   font-family: "Outfit", sans-serif;
+}
+.card p{
+    color:hsl(332, 51%, 32%) ;
+    font-weight: 600;
+  font-size: 16px;
+  margin-bottom: 10px;
+
+
+
+}
+.card ul {
+  padding-left: 24px;
+}
+
+.card ul li {
+  color: #5f5652;
+  margin-bottom: 10px;
+}
+
+.card ul li::marker {
+  color: #7a284e; /* تغيير لون النقاط للون العنابي */
+}
+
+.card ul li b {
+  color: #5f5652;
+}
+.container p{
+  
+     font-family: "Outfit", sans-serif;
+}
+.text2 li{
+
+ color: hsl(30, 10%, 34%);
+ font-family: "Outfit", sans-serif;;
+}
+.text3 li{
+    color: hsl(30, 10%, 34%);
+     font-family: "Outfit", sans-serif;
+}
+.t1 p{
+      color: hsl(30, 10%, 34%);
+}
+.t1 h1{
+    color:  hsl(24, 5%, 18%);
+}
+.text2 ul li::marker{
+    color:  hsl(14, 45%, 36%);
+}
+.text3 ol li::marker{
+  color:  hsl(14, 45%, 36%);
+  font-weight: 700;
+}
